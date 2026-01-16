@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hailu Hade | Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button id="themeToggle">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+        </button>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-code"></i></span>
+                <span class="logo-text">Hailu <span class="logo-highlight">Hade</span></span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+            
+            <nav class="nav">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" data-text="Projects">Projects</a></li>
+                    <li><a href="#education" class="nav-link" data-text="Education">Education</a></li>
+                    <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+                    <li>
+                        <a href="https://github.com/hailuhade487-rgb" class="btn btn-outline nav-github" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badges">
+                    <span class="badge badge-primary">
+                        <i class="fas fa-star"></i> Frontend Developer
+                    </span>
+                    <span class="badge badge-secondary">
+                        <i class="fas fa-graduation-cap"></i> Information Science Student
+                    </span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="hero-greeting">Hi, I'm</span>
+                    <span class="hero-name">Hailu Hade</span>
+                </h1>
+                
+                <h2 class="hero-subtitle">
+                    Building <span class="gradient-text">Digital Experiences</span> 
+                    with Modern Web Technologies
+                </h2>
+                
+                <p class="hero-description">
+                    Passionate about crafting beautiful, responsive, and user-friendly web interfaces. 
+                    Currently pursuing Information Science while mastering frontend development.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="15">0+</h3>
+                            <p class="stat-label">Projects Built</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="75">0+</h3>
+                            <p class="stat-label">Hours Coding</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="60">0%</h3>
+                            <p class="stat-label">Dedication</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary btn-lg">
+                        <i class="fas fa-rocket"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-outline btn-lg">
+                        <i class="fas fa-paper-plane"></i> Get In Touch
+                    </a>
+                    <a href="./resume.pdf" class="btn btn-secondary btn-lg" download>
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                
+                <div class="hero-social">
+                    <a href="https://github.com/hailuhade487-rgb" class="social-icon" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" class="social-icon" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://twitter.com" class="social-icon" target="_blank" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://telegram.me" class="social-icon" target="_blank" aria-label="Telegram">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-decoration">
+                        <div class="decoration-circle circle-1"></div>
+                        <div class="decoration-circle circle-2"></div>
+                        <div class="decoration-circle circle-3"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="developer-image">
+                            <div class="image-wrapper">
+                                <!-- Add your photo here - replace the URL with your image -->
+                                <img src="./images/photo_2025-12-29_22-29-56.jpg" 
+                                     alt="Hailu Hade - Frontend Developer" 
+                                     class="profile-img">
+                               
+                                <div class="image-fallback">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                            </div>
+                            <div class="online-status">
+                                <span class="status-dot"></span>
+                                <span class="status-text">Available for Projects</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Currently Working On</h3>
+                            <p>Apple Website Clone</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="progress-text">85% Complete</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tech Stack Badges -->
+                <div class="tech-stack">
+                    <div class="tech-badge html">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="tech-badge css">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="tech-badge js">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tech-badge react">
+                        <i class="fab fa-react"></i>
+                        <span>React</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About Me</span>
+                <h2 class="section-title">My Story & Passion</h2>
+                <p class="section-description">
+                    Learn about my journey, motivation, and what drives me in web development
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-container">
+                        <div class="image-wrapper">
+                            <div class="code-animation">
+                                <pre><code class="language-html">
+     &lt;div class="developer"&gt;
+     &lt;h1&gt;Hailu Hade&lt;/h1&gt;
+      &lt;p&gt;Frontend Developer&lt;/p&gt;
+      &lt;skills&gt;
+    HTML5 | CSS3 | JavaScript
+  &lt;/skills&gt;
+&lt;/div&gt;</code></pre>
+ </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                           
+                <div class="about-text">
+                    <div class="about-intro">
+                        <h3>Crafting Digital Experiences with Code</h3>
+                        <p>
+                            Hello! I'm Hailu Hade, a passionate Frontend Developer and Information Science student 
+                            at Haramaya University. My journey into web development started with a curiosity about 
+                            how websites work, which evolved into a deep passion for creating beautiful, 
+                            functional interfaces.
+                        </p>
+                    </div>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Fast Learner</h4>
+                                <p>Quick to adapt and master new technologies and frameworks</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Problem Solver</h4>
+                                <p>Enjoy tackling complex challenges with creative solutions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Team Player</h4>
+                                <p>Great collaborator with excellent communication skills</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Driven & Motivated</h4>
+                                <p>Constantly pushing boundaries and seeking improvement</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-handshake"></i> Let's Work Together
+                        </a>
+                        <a href="#projects" class="btn btn-outline">
+                            <i class="fas fa-eye"></i> View Projects
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technical Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-description">
+                    Tools and technologies I use to bring ideas to life
+                </p>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Frontend Skills -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS3 & SASS</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript (ES6+)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bootstrap 5</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools & Platforms -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">VS Code</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Responsive Design</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Figma / Adobe XD</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Currently Learning -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Currently Learning</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React.js</span>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="65"></div>
+                            </div>
+                        </div>
+                       
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">TypeScript</span>
+                                <span class="skill-percentage">40%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="40"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Next.js</span>
+                                <span class="skill-percentage">35%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="35"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Projects Section -->
+<section class="section projects" id="projects">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Portfolio</span>
+            <h2 class="section-title">Real World Projects</h2>
+            <p class="section-description">
+                A showcase of my completed projects with real code and functionality
+            </p>
+        </div>
+        
+        <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="javascript">JavaScript</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="responsive">Responsive</button>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 - Task Manager -->
+            <div class="project-card" data-category="javascript frontend responsive">
+                <div class="project-header">
+                    <div class="project-badge featured">
+                        <i class="fas fa-star"></i> Featured
+                    </div>
+                    <div class="project-type">
+                        <span class="type-label">Full Application</span>
+                    </div>
+                </div>
+                
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+     alt="Task Manager Application" 
+     class="project-img">
+                         class="project-img">
+                    <div class="project-overlay">
+                        <button class="view-details" data-project="task-manager">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="project-content">
+                    <h3 class="project-title">Task Manager Application</h3>
+                    <p class="project-description">
+                        A comprehensive task management system with CRUD operations, task categorization, 
+                        due date tracking, and local storage persistence. Built with vanilla JavaScript.
+                    </p>
+                    
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">LocalStorage</span>
+                        <span class="tech-tag">CRUD Operations</span>
+                    </div>
+                    
+                    <div class="project-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Add/Edit/Delete Tasks</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Category Management</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Due Date Tracking</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-actions">
+                        <a href="https://github.com/hailuhade487-rgb/Task-manager" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="https://github.com/hailuhade487-rgb/Task-manager" class="btn btn-outline" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Explore Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 - Emanuel Light Lite School -->
+            <div class="project-card" data-category="frontend responsive">
+                <div class="project-header">
+                    <div class="project-badge">
+                        <i class="fas fa-school"></i> Educational
+                    </div>
+                </div>
+                
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+     alt="School Website" 
+     class="project-img">
+                </div>
+                
+                <div class="project-content">
+                    <h3 class="project-title">Emanuel Light Lite School</h3>
+                    <p class="project-description">
+                        A responsive school website with multiple pages, contact forms, and information sections. 
+                        Features clean design and mobile-friendly layout for educational institutions.
+                    </p>
+                    
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">Responsive Design</span>
+                        <span class="tech-tag">Contact Forms</span>
+                    </div>
+                    
+                    <div class="project-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Multi-page Layout</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Mobile Responsive</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Clean UI Design</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-actions">
+                        <a href="https://images.unsplash.com/photo-1519070994522-88c6b756330e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="https://github.com/hailuhade487-rgb/Emanuel-Light-Lite-School-" class="btn btn-outline" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Explore Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 3 - Real-time Data Visualization -->
+            <div class="project-card" data-category="javascript frontend">
+                <div class="project-header">
+                    <div class="project-badge">
+                        <i class="fas fa-chart-line"></i> Data Visualization
+                    </div>
+                </div>
+                
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Data Visualization Dashboard" 
+                         class="project-img">
+                </div>
+                
+                <div class="project-content">
+                    <h3 class="project-title">Real-time Data Visualization</h3>
+                    <p class="project-description">
+                        Interactive data visualization project that displays real-time or simulated data 
+                        using charts and graphs. Demonstrates data handling and visualization techniques.
+                    </p>
+                    
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Data Visualization</span>
+                        <span class="tech-tag">Charts</span>
+                        <span class="tech-tag">Real-time Updates</span>
+                    </div>
+                    
+                    <div class="project-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Interactive Charts</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Real-time Data</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Responsive Visualizations</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-actions">
+                        <a href="https://github.com/hailuhade487-rgb/real-time-data-visualization" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="https://github.com/hailuhade487-rgb/real-time-data-visualization" class="btn btn-outline" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Explore Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="projects-cta">
+            <p>All projects include complete source code, documentation, and are actively maintained.</p>
+            <a href="https://github.com/hailuhade487-rgb" class="btn btn-primary btn-lg" target="_blank">
+                <i class="fab fa-github"></i> Explore All Projects on GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-description">
+                    Have a project in mind? Let's discuss how we can bring your ideas to life
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:hailuhade487@gmail.com">hailuhade487@gmail.com</a>
+                            <p>Typically responds within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/hailuhade487-rgb" target="_blank">github.com/hailuhade487-rgb</a>
+                            <p>Check out my projects and contributions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Haramaya University, Ethiopia</p>
+                            <p>Available for remote work worldwide</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h3>Connect With Me</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/hailuhade487-rgb" class="social-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-telegram"></i>
+                                <span>Telegram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <div class="contact-form-header">
+                        <h3>Start a Project</h3>
+                        <p>Fill out the form below and I'll get back to you as soon as possible</p>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                            <div class="form-note">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Your information is secure and private</span>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <div class="contact-availability">
+                        <h4><i class="fas fa-calendar-check"></i> Current Availability</h4>
+                        <div class="availability-list">
+                            <div class="availability-item available">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Available for new projects</span>
+                            </div>
+                            <div class="availability-item available">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Open to freelance work</span>
+                            </div>
+                            <div class="availability-item available">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Remote positions preferred</span>
+                            </div>
+                            <div class="availability-item available">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Fast response guaranteed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-code"></i></span>
+                            <span class="logo-text">Hailu <span class="logo-highlight">Hade</span></span>
+                        </a>
+                        <p class="footer-tagline">
+                            Building the future, one line of code at a time
+                        </p>
+                        <p class="footer-description">
+                            Frontend Developer & Information Science Student passionate about 
+                            creating beautiful, functional web experiences.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="link-group">
+                            <h4>Navigation</h4>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#skills">Skills</a></li>
+                                <li><a href="#projects">Projects</a></li>
+                                <li><a href="#education">Education</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="link-group">
+                            <h4>Technologies</h4>
+                            <ul>
+                                <li>HTML5</li>
+                                <li>CSS3 & SASS</li>
+                                <li>JavaScript</li>
+                                <li>Bootstrap 5</li>
+                                <li>Responsive Design</li>
+                                <li>Git & GitHub</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="link-group">
+                            <h4>Resources</h4>
+                            <ul>
+                                <li><a href="https://github.com/hailuhade487-rgb" target="_blank">GitHub Profile</a></li>
+                                <li><a href="./resume.pdf" download>Download CV</a></li>
+                                <li><a href="#projects">Project Showcase</a></li>
+                                <li><a href="mailto:hailuhade487@gmail.com">Email Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to my newsletter for latest projects and development insights</p>
+                    <form class="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Hailu Hade. All rights reserved.</p>
+                    <p>Built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
